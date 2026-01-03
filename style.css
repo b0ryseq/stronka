@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+IN:wght@100..400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playwrite IN", serif;
+}
+
+body {
+    background: #ffe0f5;
+    min-height: 100vh;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.main h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.button_pierwszy {
+    width: 300px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    font-size: 26px;
+    border: 1px solid grey;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.button_pierwszy:hover {
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.sorry {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+}
+
+.sorry h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    color: #333;
+}
+
+#kotek {
+    width: 400px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.ps-tekst {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    color: #555;
+    display: block;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .main h1, .sorry h1 {
+        font-size: 1.8rem;
+        padding: 0 10px;
+    }
+
+    .button_pierwszy {
+        width: 80%;
+        font-size: 20px;
+    }
+
+    #kotek {
+        width: 90%;
+    }
+
+    .ps-tekst {
+        font-size: 1rem;
+        padding: 0 15px;
+    }
+}

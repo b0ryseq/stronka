@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>kliknij</title>>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <main class="main">
+        <button type="button" class="button_pierwszy">Kliknij</button>
+    </main>
+
+    <script>
+        $(document).ready(function () {
+            $('.button_pierwszy').click(function () {
+                window.location.href = 'sorry.html';
+            });
+        });
+    </script>
+</body>
+</html>
